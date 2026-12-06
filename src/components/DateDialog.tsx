@@ -63,7 +63,7 @@ function Calendar({ mode, selected, anchor, end, picking, min, max, onPick, onHo
 }) {
   const today = todayStr()
   const [cursor, setCursor] = useState(() => {
-    const base = anchor || today
+    const base = selected || anchor || today
     const [y, m] = parse(base)
     return { y, m }
   })
