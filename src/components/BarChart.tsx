@@ -32,7 +32,7 @@ export function BarChart({ title, entries, loading }: Props) {
     chartRef.current = Highcharts.chart(containerRef.current, {
       chart: { type: 'column', height: 500 },
       title: { text: title },
-      series: [{ name: 'Total Usage', data, colorByPoint: false }],
+      series: [{ data, colorByPoint: false }],
       xAxis: {
         categories,
         labels: { rotation: -45, style: { fontSize: '12px' } },
