@@ -23,7 +23,7 @@ Only `ManicTimeReports.db` is used and read as the data source, the backend sear
 ### Clone
 
 ```sh
-git clone https://github.com/Syomes/ManicRead.git
+git clone https://github.com/SevenSec114/ManicReader.git
 ```
 
 ### Dependencies
