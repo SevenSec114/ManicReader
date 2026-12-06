@@ -1,32 +1,48 @@
-# React + TypeScript + Vite
+# ManicRead
+Previous repository: https://github.com/SevenSec114/ManicRead, now re-written in React/TypeScript.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Overview
 
-Currently, two official plugins are available:
+The Linux version of [ManicTime](https://www.manictime.com/download/linux) does not render a UI locally - it only provides timeline tracking for each application, ultimately generating a `sqlite` database file (typically located in `~/.config/manictime/`), along with a `Screenshots` directory for storage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Only `ManicTimeReports.db` is used and read as the data source, the backend searches the `Screenshots` directory to display images. The interface is rendered as a web page.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Daily**: Track by specific date
+  ![](./img/daily.png)
 
-## Expanding the Oxlint configuration
+- **Period**: Track by time range
+  ![](./img/period.png)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Usage
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+> [!NOTE]
+> ManicTime data files are typically stored in `~/.config/manictime/`. If the path has been modified, check your actual location.
+
+### Clone
+
+```sh
+git clone https://github.com/Syomes/ManicRead.git
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Dependencies
+
+```sh
+npm install
+```
+
+### Run
+
+```sh
+npm run dev
+```
+
+Or if you prefer to run a built version:
+```sh
+npm run build
+```
+
+```sh
+npm run start
+```
