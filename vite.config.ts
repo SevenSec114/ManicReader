@@ -9,4 +9,13 @@ export default defineConfig({
       '/api': 'http://127.0.0.1:8125',
     },
   },
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [{ name: 'highcharts', test: /node_modules\/highcharts/ }],
+        },
+      },
+    },
+  },
 })
